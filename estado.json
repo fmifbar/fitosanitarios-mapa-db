@@ -1,36 +1,36 @@
 {
-  "generado": "2026-12-06T12:59:39+00:00",
+  "generado": "2026-12-06T14:54:50+00:00",
   "origen": "Registro Oficial de Productos Fitosanitarios (MAPA)",
   "el_mapa_dice_que_publica": "semanalmente, los viernes a partir de las 14:00",
   "medido_el_02_10_2026": "el JSON cambio el lunes 28/09, no un viernes; del 18/09 al 28/09 no cambio nada",
-  "ultima_sincronizacion_en_la_base": "2026-12-06 12:59:36",
+  "ultima_sincronizacion_en_la_base": "2026-12-06 14:53:54",
   "filas": {
     "mapa_productos": 2111,
     "mapa_usos": 64331,
     "mapa_sustancias_activas": 379,
     "mapa_producto_composicion": 2582,
-    "mapa_plazos_seguridad": 2337,
-    "mapa_seguridad": 2090,
-    "mapa_toxicologia": 2102,
-    "mapa_mitigaciones": 3773
+    "mapa_plazos_seguridad": 2414,
+    "mapa_seguridad": 2096,
+    "mapa_toxicologia": 2108,
+    "mapa_mitigaciones": 3871
   },
   "productos_vigentes": 2010,
-  "productos_con_ficha_pdf_extraida": 2105,
+  "productos_con_ficha_pdf_extraida": 2111,
   "usos_con_sistema_de_cultivo_declarado": 30416,
   "usos_declarados_de_invernadero": 4742,
   "tamano_mb": {
-    "base": 44.8,
-    "json": 81.4
+    "base": 45.1,
+    "json": null
   },
   "variacion_respecto_a_la_anterior": {
     "mapa_productos": 0,
     "mapa_usos": 0,
     "mapa_sustancias_activas": 0,
     "mapa_producto_composicion": 0,
-    "mapa_plazos_seguridad": 0,
-    "mapa_seguridad": 0,
-    "mapa_toxicologia": 0,
-    "mapa_mitigaciones": 0
+    "mapa_plazos_seguridad": 77,
+    "mapa_seguridad": 6,
+    "mapa_toxicologia": 6,
+    "mapa_mitigaciones": 98
   },
   "aviso": "Los recuentos son de esta copia, no del Ministerio en vivo. Lo que TT EDITOR calcula a partir de estos datos (ambito, dosis agregadas, cultivos y plagas) no es oficial aunque lo parezca: es una agregacion nuestra."
 }
